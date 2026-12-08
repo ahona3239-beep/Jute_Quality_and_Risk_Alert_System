@@ -1,0 +1,28 @@
+2.0 Jute Assessment
+
+2.1 Batch Submission 
+    2.1.1 Enter jute batch information
+    2.1.2 Enter batch quantity
+    2.1.3 Submit batch details
+
+2.2 Batch Management 
+    2.2.1 View submitted batches
+    2.2.2 Update batch information
+    2.2.3 Track batch status
+
+2.3 Image Upload 
+    2.3.1 Select jute images
+    2.3.2 Upload images
+    2.3.3 Validate uploaded images
+
+2.4 Preliminary Assessment
+    2.4.1 Analyze jute quality information
+    2.4.2 Generate preliminary assessment
+
+2.5 Assessment Results
+    2.5.1 Display assessment results
+    2.5.2 View assessment details
+
+2.6 Measurement Units 
+    2.6.1 Select measurement units
+    2.6.2 Display standardized measurements

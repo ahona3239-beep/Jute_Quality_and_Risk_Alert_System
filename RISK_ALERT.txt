@@ -1,0 +1,26 @@
+6.0 Risk Alerts
+
+6.1 High Moisture Alert 
+    6.1.1 Check jute moisture level
+    6.1.2 Compare with acceptable moisture limits
+    6.1.3 Generate high moisture alert
+
+6.2 Storage Risk Alert 
+    6.2.1 Analyze jute storage conditions
+    6.2.2 Identify potential storage risks
+    6.2.3 Generate storage risk alert
+
+6.3 Fire Alert 
+    6.3.1 Evaluate available fire risk indicators
+    6.3.2 Identify potential fire hazards
+    6.3.3 Generate fire risk warning
+
+6.4 Low-Grade Alert 
+    6.4.1 Check verified jute grade
+    6.4.2 Identify low-grade jute batches
+    6.4.3 Generate low-grade alert
+
+6.5 Safe Handling Guidance 
+    6.5.1 Identify relevant risk conditions
+    6.5.2 Provide safe handling recommendations
+    6.5.3 Display preventive measures

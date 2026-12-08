@@ -1,0 +1,26 @@
+3.0 Lab and Grading
+
+3.1 Batch Review 
+    3.1.1 View submitted jute batches
+    3.1.2 Review batch information
+    3.1.3 Select batch for laboratory testing
+
+3.2 Lab Data Entry 
+    3.2.1 Enter laboratory test results
+    3.2.2 Validate laboratory data
+    3.2.3 Save test results
+
+3.3 Quality Score 
+    3.3.1 Evaluate laboratory results
+    3.3.2 Calculate jute quality score
+    3.3.3 Display quality score
+
+3.4 Final Grade 
+    3.4.1 Apply grading criteria
+    3.4.2 Determine final jute grade
+    3.4.3 Save final grade
+
+3.5 Verified Quality Information 
+    3.5.1 Verify laboratory results
+    3.5.2 Confirm final grade
+    3.5.3 Display verified quality information

@@ -1,3 +1,41 @@
-git add NON_FUNCTIONAL.txt
-git commit -m "Add non-functional requirements"
-git push -u origin docs/non-functional
+8.0 Non-Functional Requirements
+
+8.1 Security (NFR-01)
+    8.1.1 Protect user credentials
+    8.1.2 Prevent unauthorized access
+
+8.2 Privacy (NFR-02)
+    8.2.1 Protect personal information
+    8.2.2 Protect confidential records
+
+8.3 Usability (NFR-03)
+    8.3.1 Provide a user-friendly interface
+    8.3.2 Ensure easy navigation
+
+8.4 Language Support (NFR-04)
+    8.4.1 Support Bangla language
+    8.4.2 Support English language
+
+8.5 Data Integrity (NFR-05)
+    8.5.1 Maintain accurate records
+    8.5.2 Maintain consistent data
+
+8.6 Traceability (NFR-06)
+    8.6.1 Maintain batch history
+    8.6.2 Track grading and assessment records
+
+8.7 Performance (NFR-07)
+    8.7.1 Ensure acceptable response time
+    8.7.2 Process requests efficiently
+
+8.8 Reliability (NFR-08)
+    8.8.1 Ensure consistent system operation
+    8.8.2 Handle system errors
+
+8.9 Scalability (NFR-09)
+    8.9.1 Support increasing user numbers
+    8.9.2 Support increasing data volume
+
+8.10 Maintainability (NFR-10)
+    8.10.1 Maintain organized system components
+    8.10.2 Support future system updates

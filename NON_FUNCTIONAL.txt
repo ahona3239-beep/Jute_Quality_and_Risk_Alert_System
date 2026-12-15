@@ -1,0 +1,3 @@
+git add NON_FUNCTIONAL.txt
+git commit -m "Add non-functional requirements"
+git push -u origin docs/non-functional

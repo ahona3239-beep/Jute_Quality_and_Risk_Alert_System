@@ -34,5 +34,5 @@
 
 9.7 Project Delivery
     9.7.1 Prepare final documentation
-    9.7.2 Prepare system demonstration
+    9.7.2 Prepare systems demonstration
     9.7.3 Submit final project

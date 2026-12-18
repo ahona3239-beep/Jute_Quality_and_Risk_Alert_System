@@ -22,4 +22,4 @@
 6.6 Additional risk alerts
     1.The system will notify if there is anything serious.
     2. The system will generate a high risk alert if fire is detected.
-    3. The system will show risk as levels as high, medium and low.
+    3. The system will show risk as levels as high,medium and low.

@@ -30,7 +30,7 @@
 
 8.8 Reliability (NFR-08)
     8.8.1 Ensure consistent system operation
-    8.8.2 Handle system errors
+    8.8.2 Handle system crash.
 
 8.9 Scalability (NFR-09)
     8.9.1 Support increasing user numbers

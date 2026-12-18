@@ -1,0 +1,16 @@
+7.0 Administration
+
+7.1 Grading Criteria (FR-33)
+    7.1.1 Define jute grading criteria
+    7.1.2 Update grading standards
+    7.1.3 Manage grading rules
+
+7.2 Product Information (FR-34)
+    7.2.1 Add product information
+    7.2.2 Update product details
+    7.2.3 Manage product records
+
+7.3 Report Generation (FR-35)
+    7.3.1 Generate quality assessment reports
+    7.3.2 Generate fraud and risk reports
+    7.3.3 View and export reports

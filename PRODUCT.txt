@@ -30,3 +30,14 @@
     4.6.1 Identify reusable jute waste
     4.6.2 Suggest waste utilization methods
     4.6.3 Display suitable recommendations
+
+4.7 Product Category Management
+    4.7.1 Categorize products based on product type
+    4.7.2 Organize products by quality grade
+    4.7.3 Display products by category
+
+4.8 Product Information Management
+    4.8.1 Store product details
+    4.8.2 Update product information
+    4.8.3 Display product specifications
+
